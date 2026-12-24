@@ -53,6 +53,7 @@
 | [0012-integer-to-roman](https://github.com/anir-1reddy/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/anir-1reddy/leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/anir-1reddy/leetcode/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/anir-1reddy/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anir-1reddy/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anir-1reddy/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/anir-1reddy/leetcode/tree/master/1201-ugly-number-iii) |
@@ -549,4 +550,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/anir-1reddy/leetcode/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anir-1reddy/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
