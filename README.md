@@ -12,6 +12,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/anir-1reddy/leetcode/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/anir-1reddy/leetcode/tree/master/0061-rotate-list) |
 | [0148-sort-list](https://github.com/anir-1reddy/leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anir-1reddy/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -87,6 +88,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/anir-1reddy/leetcode/tree/master/0014-longest-common-prefix) |
+| [0031-next-permutation](https://github.com/anir-1reddy/leetcode/tree/master/0031-next-permutation) |
 | [0056-merge-intervals](https://github.com/anir-1reddy/leetcode/tree/master/0056-merge-intervals) |
 | [0130-surrounded-regions](https://github.com/anir-1reddy/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/anir-1reddy/leetcode/tree/master/0200-number-of-islands) |
