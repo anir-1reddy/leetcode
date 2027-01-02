@@ -12,6 +12,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/anir-1reddy/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/anir-1reddy/leetcode/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/anir-1reddy/leetcode/tree/master/0061-rotate-list) |
 | [0148-sort-list](https://github.com/anir-1reddy/leetcode/tree/master/0148-sort-list) |
@@ -29,6 +30,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/anir-1reddy/leetcode/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/anir-1reddy/leetcode/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/anir-1reddy/leetcode/tree/master/0148-sort-list) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anir-1reddy/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -88,6 +90,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/anir-1reddy/leetcode/tree/master/0014-longest-common-prefix) |
+| [0018-4sum](https://github.com/anir-1reddy/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/anir-1reddy/leetcode/tree/master/0031-next-permutation) |
 | [0056-merge-intervals](https://github.com/anir-1reddy/leetcode/tree/master/0056-merge-intervals) |
 | [0130-surrounded-regions](https://github.com/anir-1reddy/leetcode/tree/master/0130-surrounded-regions) |
